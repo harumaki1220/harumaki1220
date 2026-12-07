@@ -33,6 +33,13 @@ jobs:
           token: ${{ secrets.STATS_TOKEN }}
           core_version: 2.2.1
 
+      - name: Generate streak card
+        uses: DenverCoder1/github-readme-streak-stats@51cfb8879073b4c016ce6286016de0b14d179077 # v1.7.0
+        with:
+          options: user=${{ github.repository_owner }}&hide_border=true&background=00000000&disable_animations=true
+          path: cards/streak.svg
+          token: ${{ secrets.STATS_TOKEN }}
+
       - name: Push to output branch
         run: |
           cd cards
