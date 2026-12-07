@@ -11,5 +11,9 @@
     <img src="https://raw.githubusercontent.com/harumaki1220/harumaki1220/output/top-langs.svg" alt="Top Languages" height="165" />
   </p>
 
+  <p>
+    <img src="https://raw.githubusercontent.com/harumaki1220/harumaki1220/output/streak.svg" alt="GitHub Streak" height="165" />
+  </p>
+
   <sub>Icon by <a href="https://x.com/yng_hoti">@yng_hoti</a> 🎨</sub>
 </div>
